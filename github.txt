@@ -1,0 +1,17 @@
+-------------------------------------------------------------------------------------
+Got to folder link which code-folder want to push on the github-
+
+1.copy the link --or open cmd at that path only-
+
+2.use git init command to make git init file to push our code to GitHub.
+
+3.then git add .  [To add all file]
+
+4.then use--   git commit -m "you commit message"
+
+5.before pushing the you file into GitHub remote repo just go to GitHub and create repo and copy GitHub link-
+
+like- git remote add origin https://github.com/ckp56780/Crud_Using_Springboot_ReactJs_MYsql
+
+6.then push--- git push -u origin  master/main.
+------------------------------------------------------------------------------------
