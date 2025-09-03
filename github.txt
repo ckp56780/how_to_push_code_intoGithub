@@ -15,3 +15,23 @@ like- git remote add origin https://github.com/ckp56780/Crud_Using_Springboot_Re
 
 6.then push--- git push -u origin  master/main.
 ------------------------------------------------------------------------------------
+
+1. Navigate to your local folder repo which allready push the code intot the github and again want to add another folder like frontend or backend then navigate to that folder
+cd path/to/My_Practice_java
+
+2. Create a new folder for your frontend project or navigate to your folder in allready exist
+mkdir crudF
+
+3 Then add your folder with folder name
+git add .
+//or 
+git add crud
+
+4.commit you changes to staggig area
+git commit -m "first commit"
+
+5. Pull remote changes to avoid conflicts
+git pull origin master --rebase
+
+6.push you 2nd folder code to same repo as in 2nd folder then 
+git push -u origin master
