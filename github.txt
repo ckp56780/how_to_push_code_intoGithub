@@ -19,8 +19,8 @@ like- git remote add origin https://github.com/ckp56780/Crud_Using_Springboot_Re
 1. Navigate to your local folder repo which allready push the code intot the github and again want to add another folder like frontend or backend then navigate to that folder
 cd path/to/My_Practice_java
 
-2. Create a new folder for your frontend project or navigate to your folder in allready exist
-mkdir crudF
+2. Create a new folder for your frontend project or navigate to your folder if allready exist
+mkdir crud
 
 3 Then add your folder with folder name
 git add .
